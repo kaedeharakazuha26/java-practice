@@ -18,6 +18,7 @@ public class BasicArrayList {
              System.out.println(birds2.isEmpty());
              birds2.clear();
                System.out.println(birds2.isEmpty());
+               
 
     }
 }
